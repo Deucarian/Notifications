@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.notifications",
-  "displayName": "Deucarian Notifications",
+  "displayName": "KernKit Notifications",
   "ownedCapabilities": [
     "notification-lifecycle"
   ],
