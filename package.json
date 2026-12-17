@@ -1,12 +1,12 @@
 {
   "name": "com.deucarian.notifications",
-  "displayName": "Deucarian Notifications",
+  "displayName": "KernKit Notifications",
   "version": "0.7.2",
   "unity": "2022.3",
   "description": "Keyed notification lifecycle, batched semantic feedback, and reusable Unity presenters.",
   "license": "MIT",
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "notifications",
     "warnings",
     "ui",
