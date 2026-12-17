@@ -1,4 +1,4 @@
-# Deucarian Notifications
+# KernKit Notifications
 
 ## Default notification prefab
 
@@ -12,7 +12,7 @@ The default Resolve button is available on persistent messages when a lifecycle 
 
 ## Asset selection and project defaults
 
-Notification Lab's audio selector uses the configured project audio palette, falling back to the bundled Deucarian palette. Choose can find project and installed package assets; Create and Customize make project assets explicitly. The recipe picker can create a recipe from the current lab configuration; select a recipe and choose Load to apply it. Merely opening the Lab does not save a recipe or change runtime configuration.
+Notification Lab's audio selector uses the configured project audio palette, falling back to the bundled palette. Choose can find project and installed package assets; Create and Customize make project assets explicitly. The recipe picker can create a recipe from the current lab configuration; select a recipe and choose Load to apply it. Merely opening the Lab does not save a recipe or change runtime configuration.
 
 ## Registered definitions are required
 
@@ -151,7 +151,7 @@ again. Use persistent lifetimes for ongoing hardware faults.
 
 ## Notification Lab (Unity Editor)
 
-Open **Deucarian Control Center > Experience > Notifications > Open Notification Lab**.
+Open **KernKits Control Center > Experience > Notifications > Open Notification Lab**.
 The lab also registers as **Notification Lab** in Control Center search.
 
 1. Press **Add new message** to display an example warning. Every click adds a
@@ -215,7 +215,7 @@ Switching palettes or profiles never auto-plays a sound.
 ## Audio integration
 
 The core only emits a semantic role ID through `INotificationFeedbackSink`.
-`ThemedNotificationFeedbackSink` is the optional adapter to Deucarian Theming.
+`ThemedNotificationFeedbackSink` is the optional adapter to KernKit Theming.
 Missing audio is always a safe no-op and never affects visual state.
 
 ## Presentation
@@ -245,16 +245,16 @@ visible; it is not a backlog of stale notices.
 
 Choose **None**, **Fade**, **Scale**, or **Slide** separately for showing and hiding.
 Defaults are a 0.18-second fade in and 0.14-second fade out. None (or duration zero)
-disables motion. Deucarian UI owns the reversible transition; Notifications adapts
+disables motion. KernKit UI owns the reversible transition; Notifications adapts
 its progress to rows using unscaled time. Rows are keyed, so content updates do not
 restart motion and reappearing rows can reverse an exit. Exiting rows retain a slot
 until their animation completes: even during replacement the maximum is respected.
 Animation never resolves a notification or requests sound.
 
-Rows consume Deucarian Theming's nearest/active provider or project theme. Surface,
+Rows consume KernKit Theming's nearest/active provider or project theme. Surface,
 primary/secondary text, semantic status colors and an optional typography profile
 update with the theme. `NotificationViewStyle` selects text/surface role IDs and
-supplies fallback severity accents. The list inspector uses the shared Deucarian
+supplies fallback severity accents. The list inspector uses the shared KernKits
 editor UI. The existing Theming dependency now covers visual styling as well as audio;
 `com.deucarian.ui` supplies motion, without introducing a second animation system.
 
@@ -271,13 +271,13 @@ stay independent of text and animation.
 
 ## Testing and optional motion
 
-Open **Notification Lab** from the Deucarian Control Center. The pinned
+Open **Notification Lab** from the KernKits Control Center. The pinned
 destination identifies editor-only lifecycle preview versus the running
 application. Start with the message, severity, lifetime and **Add message**.
 Advanced controls contain overflow/repetition tests, audio, presentation and
 reusable recipe assets; recipes never save a live connection or injected rows.
 
-Presentation settings include **Lazy follow anchor**. This is Deucarian UI
+Presentation settings include **Lazy follow anchor**. This is KernKit UI
 motion applied to the whole world-space or screen-space-camera list, with movement/rotation dead zones
 and response tuning. Turning it off or disabling the list restores fixed local
 placement. Screen-space overlays (and camera-space canvases without an assigned
